@@ -1036,10 +1036,10 @@
   resolved "https://registry.yarnpkg.com/@gar/promisify/-/promisify-1.1.3.tgz#555193ab2e3bb3b6adc3d551c9c030d9e860daf6"
   integrity sha512-k2Ty1JcVojjJFwrg/ThKi2ujJ7XNLYaFGNB/bWT9wGR+oSMJHMa5w+CUq6p/pVrKeNNgA7pCqEcjSnHVoqJQFw==
 
-"@github/hotkey@^2.0":
-  version "2.3.1"
-  resolved "https://registry.yarnpkg.com/@github/hotkey/-/hotkey-2.3.1.tgz#366011806be0fe5742c13f28eb6790da4422b997"
-  integrity sha512-+aEUEKAsJnnZElLKW5vdXJ9o7g0PXDGN9w54kDm4BorHyQiUVXRLcaDbBS41T62iyO+tqlCO1NuQrYbrbS8Z2Q==
+"@github/hotkey@^4.0":
+  version "4.0.1"
+  resolved "https://registry.yarnpkg.com/@github/hotkey/-/hotkey-4.0.1.tgz#e82bc0d664dde05c93dcc05701771d846d6c3fc8"
+  integrity sha512-GP2TfbV/g5l73/34d1f0jeWuucFwuGVr5c6d9DVkBlfwYESAR5JDMVE2yFny7bFyft9cIHpSE62TpyiTzAT7bg==
 
 "@humanfs/core@^0.19.2":
   version "0.19.2"
