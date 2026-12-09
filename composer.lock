@@ -10572,16 +10572,16 @@
         },
         {
             "name": "symfony/polyfill-intl-messageformatter",
-            "version": "v1.43.3",
+            "version": "v1.44.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/symfony/polyfill-intl-messageformatter.git",
-                "reference": "dfa56f95dd56818a2262ef34a0d6bf8ccaa5922f"
+                "reference": "d7f1f5091a64d1c2821c1ec844dd4fbcb99709a7"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/symfony/polyfill-intl-messageformatter/zipball/dfa56f95dd56818a2262ef34a0d6bf8ccaa5922f",
-                "reference": "dfa56f95dd56818a2262ef34a0d6bf8ccaa5922f",
+                "url": "https://api.github.com/repos/symfony/polyfill-intl-messageformatter/zipball/d7f1f5091a64d1c2821c1ec844dd4fbcb99709a7",
+                "reference": "d7f1f5091a64d1c2821c1ec844dd4fbcb99709a7",
                 "shasum": ""
             },
             "require": {
@@ -10633,7 +10633,7 @@
                 "shim"
             ],
             "support": {
-                "source": "https://github.com/symfony/polyfill-intl-messageformatter/tree/v1.43.3"
+                "source": "https://github.com/symfony/polyfill-intl-messageformatter/tree/v1.44.1"
             },
             "funding": [
                 {
@@ -10653,7 +10653,7 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-10-28T09:42:05+00:00"
+            "time": "2026-12-05T12:28:43+00:00"
         },
         {
             "name": "symfony/polyfill-intl-normalizer",
